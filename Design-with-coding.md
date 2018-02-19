@@ -1,10 +1,10 @@
 ## Welcome to the design.coding wiki!
 
 ### OpenScad
-OpenSCAD is software for creating solid 3D CAD objects. It is based on **CSG** ; constructive solid geometry modeliing which creates complex shapes by adding and/or subtracting primitive shapes such as cube, sphere, and cylinder. This document was edited from [how to use OpenSCAD](How to use Openscad)<br>
+OpenSCAD is software for creating solid 3D CAD objects. It is based on **CSG** ; constructive solid geometry modeliing which creates complex shapes by adding and/or subtracting primitive shapes such as cube, sphere, and cylinder. This document was edited from [how to use OpenSCAD by Jérémie FRANCOIS](http://www.tridimake.com/2014/09/how-to-use-openscad-tricks-and-tips-to.html)<br>
 
 #### Useful links
-* [how to use OpenSCAD](How to use Openscad)
+* [how to use OpenSCAD](http://www.tridimake.com/2014/09/how-to-use-openscad-tricks-and-tips-to.html)
 * [intro to OpenScad by Stephanie Shaltes ](https://docs.google.com/file/d/0B2JeabMAGYGqakE2dS0tUVc3Rnc/edit)<br>
 * [OpenScad.org](http://www.openscad.org/)<br>
 * [OpenScad User Manual](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual)<br>
